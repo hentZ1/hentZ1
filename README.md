@@ -11,6 +11,8 @@
   </tr>
 </table>
 
+---
+
 <p align="center">
   <img src="https://cdn.simpleicons.org/linux/E5484D" alt="Linux" height="48">
   &nbsp;&nbsp;&nbsp;
